@@ -1,6 +1,6 @@
 {
   "name": "avtc-pi",
-  "version": "1.1.26",
+  "version": "1.1.27",
   "description": "An extension suite — deterministic feature development, subagent delegation, working-memory, behavioral learning, parallel-work guardrails, durable decisions, notifications, and more.",
   "type": "module",
   "main": "./index.ts",
@@ -58,6 +58,6 @@
     "avtc-pi-ask-user-question": "^1.0.10",
     "avtc-pi-notification": "^1.0.11",
     "avtc-pi-logger": "^1.0.6",
-    "avtc-pi-session-owl": "^1.4.6"
+    "avtc-pi-session-owl": "^1.5.0"
   }
 }
